@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jewellery Calculator | Shri Darshan Jewellers</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header compact">
+    <a class="brand" href="index.html"><span class="brand-mark">SD</span><span><strong>Shri Darshan Jewellers</strong><small>श्री दर्शन ज्वेलर्स</small></span></a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" data-nav-toggle><i data-lucide="menu"></i></button>
+    <nav class="main-nav" data-nav>
+      <a class="nav-link" href="index.html">Home</a>
+      <div class="nav-item" data-nav-item>
+        <button class="dropdown-toggle" type="button">Collections <i data-lucide="chevron-down"></i></button>
+        <div class="dropdown-menu">
+          <a href="gold.html">Gold Jewellery</a>
+          <a href="silver.html">Silver Artifacts</a>
+          <a href="bridal.html">Bridal Edit</a>
+          <a href="earrings.html">Earrings</a>
+          <a href="rings.html">Rings</a>
+          <a href="necklace.html">Necklaces</a>
+          <a href="collections.html">All Collections</a>
+        </div>
+      </div>
+      <div class="nav-item" data-nav-item>
+        <button class="dropdown-toggle" type="button">Explore <i data-lucide="chevron-down"></i></button>
+        <div class="dropdown-menu">
+          <a href="about.html">About Us</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="reviews.html">Customer Reviews</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+      <div class="nav-item" data-nav-item>
+        <button class="dropdown-toggle" type="button">Services <i data-lucide="chevron-down"></i></button>
+        <div class="dropdown-menu">
+          <a href="custom-order.html">Custom Order</a>
+          <a href="calculator.html">Price Calculator</a>
+          <a href="contact.html">Visit Showroom</a>
+          <a href="https://wa.me/917792988877">WhatsApp Enquiry</a>
+        </div>
+      </div>
+      <a class="nav-link" href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Gold and silver estimate</p>
+      <h1>Jewellery price calculator for quick planning.</h1>
+      <p>Enter live market rate manually, then add weight, making charge, GST and optional stone value.</p>
+    </section>
+    <section class="section calc-layout">
+      <form class="calculator" data-calculator>
+        <label>Metal
+          <select name="metal">
+            <option value="gold">Gold</option>
+            <option value="silver">Silver</option>
+          </select>
+        </label>
+        <label>Purity
+          <select name="purity">
+            <option value="1">24K / 999</option>
+            <option value="0.916" selected>22K / 916</option>
+            <option value="0.75">18K / 750</option>
+            <option value="0.925">Silver 925</option>
+          </select>
+        </label>
+        <label>Rate per gram (Rs.)
+          <input type="number" name="rate" min="1" value="6800">
+        </label>
+        <label>Weight (grams)
+          <input type="number" name="weight" min="0" step="0.01" value="10">
+        </label>
+        <label>Making charge (%)
+          <input type="number" name="making" min="0" step="0.1" value="12">
+        </label>
+        <label>Stone or extra value (Rs.)
+          <input type="number" name="stone" min="0" value="0">
+        </label>
+        <label>GST (%)
+          <input type="number" name="gst" min="0" step="0.1" value="3">
+        </label>
+      </form>
+      <aside class="calc-result">
+        <span>Estimated total</span>
+        <strong data-total>Rs. 0</strong>
+        <div class="result-lines" data-breakdown></div>
+        <a class="btn primary" data-whatsapp-estimate href="https://wa.me/917792988877"><i data-lucide="message-circle"></i> Send estimate on WhatsApp</a>
+        <p>Final price depends on exact rate, weight, wastage, making, stones and in-store confirmation.</p>
+      </aside>
+    </section>
+  </main>
+  <div class="floating-actions"><a class="float-btn" href="tel:+917792988877"><i data-lucide="phone"></i></a><a class="float-btn whatsapp" href="https://wa.me/917792988877"><i data-lucide="message-circle"></i></a></div>
+  <footer class="site-footer"><div><strong>Shri Darshan Jewellers</strong><p>Calculator is an estimate for planning.</p></div><div><a href="tel:+917792988877">077929 88877</a><a href="contact.html">Contact</a></div></footer>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script><script src="js/main.js"></script>
+</body>
+</html>
